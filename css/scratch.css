@@ -1,0 +1,232 @@
+/* From-Scratch Stylesheet for Florida Weather Page */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e6f2f5; /* Custom soft coastal sky background */
+    color: #1e2d3b; /* Custom dark slate font color */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Div 1: Hero Header & Navigation */
+.hero-header {
+    background-image:
+        linear-gradient(rgba(11, 79, 108, 0.45), rgba(11, 79, 108, 0.45)),
+        url('../Images/Altocumulus clouds.jpeg');
+    background-position: center;
+    background-size: cover;
+    color: #ffffff;
+    padding: 30px 20px 50px 20px;
+    text-align: center;
+    border-bottom: 5px solid #f79256;
+}
+
+.top-nav {
+    margin-bottom: 30px;
+}
+
+.top-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.15);
+    font-size: 0.9rem;
+}
+
+.top-nav a:hover {
+    background-color: #f79256;
+    color: #ffffff;
+}
+
+.top-nav a.app-link {
+    background-color: #f79256;
+}
+
+.hero-header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.6rem;
+    margin: 10px 0;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #e0f7fa;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Div 2, 3, 4: Positioned Content Cards */
+.content-card {
+    background-color: #ffffff;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(11, 79, 108, 0.12);
+    border-left: 6px solid #01baef;
+}
+
+.content-card h2 {
+    color: #0b4f6c;
+    font-family: Georgia, 'Times New Roman', serif;
+    margin-top: 0;
+}
+
+/* Nested List Styling */
+.season-list > li {
+    margin-bottom: 16px;
+    color: #0b4f6c;
+}
+
+.season-list ul {
+    margin-top: 8px;
+    color: #2c3e50;
+    font-weight: normal;
+}
+
+.season-list ul li {
+    margin-bottom: 6px;
+}
+
+/* Image Box */
+.photo-box {
+    max-width: 50%;
+    text-align: center;
+    margin: 25px auto 0;
+}
+
+.featured-photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.featured-photos figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #dcecef;
+}
+
+.featured-photos img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.photo-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #0b4f6c;
+}
+
+.caption {
+    font-size: 0.9rem;
+    color: #546e7a;
+    font-style: italic;
+}
+
+/* Responsive YouTube Wrapper */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.small-note {
+    font-size: 0.85rem;
+    color: #607d8b;
+    margin-top: 10px;
+}
+
+/* Tableau Container */
+.tableau-container {
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+.tableauPlaceholder {
+    width: 721px;
+    max-width: 100%;
+    height: 516px;
+    margin: 0 auto;
+}
+
+.tableauPlaceholder object {
+    max-width: 100%;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.photo-gallery figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #dcecef;
+}
+
+.photo-gallery img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .photo-box {
+        max-width: 75%;
+    }
+
+    .photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 420px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Div 5: Footer */
+.page-footer {
+    background-color: #0b4f6c;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+.page-footer a {
+    color: #f79256;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+.page-footer a:hover {
+    text-decoration: underline;
+}

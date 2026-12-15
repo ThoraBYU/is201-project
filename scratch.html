@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Florida Weather &amp; Climate — From Scratch</title>
+    <!-- Custom From-Scratch Stylesheet (No Bootstrap) -->
+    <link rel="stylesheet" href="css/scratch.css" />
+</head>
+<body id="top">
+
+    <!-- Div 1: Top Navigation & Header Banner -->
+    <div class="hero-header">
+        <nav class="top-nav">
+            <a href="index.html">← Back to Home</a>
+            <a href="#seasons">Weather Seasons</a>
+            <a href="#video">Storm Science</a>
+            <a href="#tableau">Interactive Data</a>
+            <a href="app.html" class="app-link">Launch Florida Weather App →</a>
+        </nav>
+
+        <h1>Understanding Florida Weather</h1>
+        <p class="subtitle">From daily summer sea-breeze thunderstorms in St. Cloud to Atlantic hurricane tracking</p>
+    </div>
+
+    <!-- Div 2: Main Content Container (Nested List + Custom Image) -->
+    <div class="content-card" id="seasons">
+        <h2>Florida's Three Distinct Weather Seasons</h2>
+        <p>Growing up in Central Florida means learning to read the sky by noon. Unlike states with four traditional seasons, Florida's climate revolves around heat, humidity, and sea-breeze convergence:</p>
+
+        <!-- Ordered List with Embedded Unordered Lists -->
+        <ol class="season-list">
+            <li>
+                <strong>Summer Convective Storm Season (June – September)</strong>
+                <ul>
+                    <li>Daily 3:00 PM thunderstorms triggered when east and west coast sea breezes collide over Central Florida.</li>
+                    <li>High heat indexes regularly exceeding 100°F with tropical humidity.</li>
+                    <li>Essential gear: a compact umbrella in the car and sun protection for morning outdoor workouts.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Peak Atlantic Hurricane Season (August – October)</strong>
+                <ul>
+                    <li>Warm ocean waters fuel tropical storms and hurricanes approaching from the Atlantic or Gulf of Mexico.</li>
+                    <li>Requires tracking barometric pressure, cone-of-uncertainty forecasts, and inland wind gusts.</li>
+                    <li>Standard prep: bottled water, flashlights, portable battery banks, and securing outdoor patio items.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Mild Dry Winter Season (November – April)</strong>
+                <ul>
+                    <li>Low humidity, sunny skies, and daytime highs in the upper 60s to mid-70s.</li>
+                    <li>Occasional brief cold fronts dipping overnight temperatures into the 40s.</li>
+                    <li>Ideal conditions for outdoor distance running, fishing, and coastal trips.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <!-- Mini Photo Gallery -->
+        <div id="pictures">
+            <h2>My Pictures</h2>
+            <div class="photo-gallery">
+                <figure>
+                    <img src="Images/Deep blue storm clouds.jpeg" alt="Deep blue storm clouds" />
+                </figure>
+                <figure>
+                    <img src="Images/Double lighting bolt.jpeg" alt="Double lightning bolt" />
+                </figure>
+                <figure>
+                    <img src="Images/FL beach.jpg" alt="Florida beach" />
+                </figure>
+                <figure>
+                    <img src="Images/Pink and orange post storm sky.jpeg" alt="Pink and orange Florida sky after a storm" />
+                </figure>
+                <figure>
+                    <img src="Images/Lightning exploding in storm.jpeg" alt="Lightning exploding in a storm" />
+                </figure>
+                <figure>
+                    <img src="Images/Rain storm.jpeg" alt="Rain storm" />
+                </figure>
+            </div>
+        </div>
+
+        <!-- Featured Weather Photos -->
+        <div class="featured-photos">
+            <figure>
+                <img src="Images/Fl sunset.jpg" alt="Florida sunset" />
+            </figure>
+            <figure>
+                <img src="Images/Sunset on the ranch.jpeg" alt="Sunset on the ranch" />
+            </figure>
+        </div>
+    </div>
+
+    <!-- Div 3: Embedded YouTube Video Section -->
+    <div class="content-card" id="video">
+        <h2>Why Does It Rain Every Afternoon in Florida?</h2>
+        <p>Watch how Florida's peninsula geography creates colliding sea breezes that spark daily summer thunderstorms:</p>
+
+        <div class="video-wrapper">
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/awiK4bAVk4o"
+                    title="Florida Weather Video"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+        </div>
+    </div>
+
+    <!-- Div 4: Live Interactive Tableau Visualization -->
+    <div class="content-card" id="tableau">
+        <h2>Interactive Climate &amp; Storm Data (Tableau)</h2>
+        <p>Explore live, interactive weather and hurricane trends below:</p>
+        <div class="tableau-container">
+            <div class="tableauPlaceholder" id="viz1797357989486" style="position: relative">
+                <noscript>
+                    <a href="#"><img alt="Florida Weather Explorer" src="https://public.tableau.com/static/images/Fl/Florida_weather_explorer/FloridaWeatherExplorer/1_rss.png" style="border: none" /></a>
+                </noscript>
+                <object class="tableauViz" style="display:none;">
+                    <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                    <param name="embed_code_version" value="3" />
+                    <param name="site_root" value="" />
+                    <param name="name" value="Florida_weather_explorer&#47;FloridaWeatherExplorer" />
+                    <param name="tabs" value="no" />
+                    <param name="toolbar" value="yes" />
+                    <param name="static_image" value="https://public.tableau.com/static/images/Fl/Florida_weather_explorer/FloridaWeatherExplorer/1.png" />
+                    <param name="animate_transition" value="yes" />
+                    <param name="display_static_image" value="yes" />
+                    <param name="display_spinner" value="yes" />
+                    <param name="display_overlay" value="yes" />
+                    <param name="display_count" value="yes" />
+                    <param name="language" value="en-US" />
+                </object>
+            </div>
+        </div>
+        <script type="text/javascript">
+            var divElement = document.getElementById("viz1797357989486");
+            var vizElement = divElement.getElementsByTagName("object")[0];
+            vizElement.style.width = "100%";
+            vizElement.style.height = "516px";
+            var scriptElement = document.createElement("script");
+            scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+    </div>
+
+    <!-- Div 5: Footer with On-Page Anchor Back to Top -->
+    <div class="page-footer">
+        <p><a href="#top">↑ Back to Top</a> | <a href="index.html">Return to Main Portfolio</a> | <a href="app.html">Try the Florida Weather Web App</a></p>
+        <p>&copy; 2026 Thora Gaston — Built From Scratch with HTML &amp; CSS</p>
+    </div>
+
+</body>
+</html>
